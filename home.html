@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Cookie Clicker</title>
+    <style>
+        body {
+            background-color: transparent;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        button.clicker{
+    color: white;
+    height: 175px;
+    width: 175px;
+    padding: 0;
+    background-color: transparent;
+    background-image: url("EE56FF84-5987-4504-A772-6B7B96DF2D97.PNG");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    outline: none;
+    border:none;
+    box-shadow: none;
+    appearance: none;
+}
+
+        h1 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Der rote Kasten */
+        .button-box {
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center; /* Zentriert alles im Kasten */
+            width: 220px;
+            height: 90px;
+            border-radius: 8px;
+            gap: 15px; /* Abstand zwischen dem Pfeil und dem Text "Play" */
+        }
+
+        /* Der Pfeil (als Bild) */
+        .button-box img {
+            height: 40px; /* Größe des Pfeils */
+            width: auto;
+            filter: invert(1); /* Macht den Pfeil weiß (falls er schwarz war) */
+        }
+
+        /* Der Text "Play" */
+        .button-box a {
+            color: yellow;          /* 1. FARBE ÄNDERN: Hier kannst du die Farbe einstellen (z.B. yellow, white, #00ff00) */
+            font-size: 28px;        /* 2. GRÖSSE ÄNDERN: Hier machst du den Text größer oder kleiner */
+            text-decoration: none;  /* Entfernt den Unterstrich */
+            font-weight: bold;      /* Macht den Text fett */
+            
+            /* 3. HÖHE ANPASSEN: Wenn der Text etwas höher oder tiefer soll, ändere diesen Wert: */
+            position: relative;
+            top: 0px; /* Minus-Werte (-2px) ziehen den Text nach oben, Plus-Werte nach unten */
+        }
+        h2 {text-align: center;}
+        h2 img{height: 60px;
+        align-items: center;
+        }
+     </style>
+</head>
+<body>
+
+    <h1>Hello, welcome<br> to our game<br> cake clicker</h1>
+    <button class="clicker"></button>
+    <h2>click here to play<br><img src="IMG_3533.PNG" alt="fingerdown"></h2>
+    <div class="button-box">
+        <!-- Das Play-Bild / Pfeil -->
+        <a href="index.html">
+            <img src="IMG_3541.PNG" alt="Play Pfeil">
+        </a>
+        
+        <!-- Der Text "Play" -->
+        <a href="index.html">Play</a>
+    </div>
+
+</body>
+</html>
